@@ -1,0 +1,225 @@
+"use client";
+import { useRef, useEffect } from "react";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import Image from "next/image";
+import Link from "next/link";
+
+gsap.registerPlugin(ScrollTrigger);
+
+const services = [
+  {
+    id: 1,
+    title: "Vertical Drama Productions",
+    description:
+      "We specialise in high performing, story led microdramas and vertical content, tailored to your platform’s needs and audience trends. From casting and filming to post production, we provide end to end support to deliver polished, mobile first content that engages and entertains.",
+    image: "/images/services1.webp",
+    video: "/video/Vertical-Drama-Productions.MOV",
+    link: "/vertical-drama",
+  },
+  {
+    id: 2,
+    title: "Branded Microdrama",
+    description:
+      "Marketing is evolving fast as audiences' attention continues to shift and right now, our phones are winning the battle. For brands, the challenge isn't just awareness anymore; it's activation, creating emotional connections that turn attention into engagement, loyalty, and action.",
+    image: "/images/140.png",
+    link: "/branded-microdrama",
+  },
+  {
+    id: 3,
+    title: "Line Production",
+    description:
+      "We are a UK based line production partner for global studios and producers, delivering seamless production support for television and film across London and the UK.",
+    image: "/images/services3.webp",
+    link: "/line-production",
+  },
+  {
+    id: 4,
+    title: "Licensing & Content Partnership",
+    description:
+      "Our catalogue blends original productions with hand picked microdramas from leading production companies and platforms.",
+    image: "/images/services/licensing.jpg",
+    link: "/licensing-content",
+  },
+];
+
+export default function Services() {
+  const sectionRef = useRef<HTMLDivElement>(null);
+  const scrollRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      gsap.fromTo(
+        ".services-subtitle",
+        { y: 100, opacity: 0 },
+        {
+          y: 0,
+          opacity: 1,
+          duration: 1.4,
+          ease: "power4.out",
+          scrollTrigger: { trigger: ".services-subtitle", start: "top 80%" },
+        }
+      );
+
+      gsap.fromTo(
+        ".services-title",
+        { y: 180, opacity: 0 },
+        {
+          y: 0,
+          opacity: 1,
+          duration: 1.6,
+          ease: "power4.out",
+          scrollTrigger: { trigger: ".services-title", start: "top 80%" },
+        }
+      );
+
+      document.querySelectorAll(".service-card").forEach((card, i) => {
+        const img = card.querySelector(
+          "img, video"
+        ) as HTMLImageElement | HTMLVideoElement;
+
+        gsap.fromTo(
+          card,
+          { opacity: 0, y: 200 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 1.6,
+            delay: i * 0.15,
+            ease: "power4.out",
+            scrollTrigger: { trigger: card, start: "top 90%" },
+          }
+        );
+
+        if (img) {
+          gsap.to(img, {
+            scale: 1.15,
+            ease: "none",
+            scrollTrigger: {
+              trigger: card,
+              scrub: 1.2,
+              start: "top bottom",
+              end: "bottom top",
+            },
+          });
+        }
+      });
+    }, sectionRef);
+
+    return () => ctx.revert();
+  }, []);
+
+  useEffect(() => {
+    const slider = scrollRef.current;
+    if (!slider) return;
+
+    let isDown = false;
+    let startX = 0;
+    let scrollLeft = 0;
+
+    slider.addEventListener("mousedown", (e) => {
+      isDown = true;
+      startX = e.pageX - slider.offsetLeft;
+      scrollLeft = slider.scrollLeft;
+      slider.classList.add("cursor-grabbing");
+    });
+
+    slider.addEventListener("mouseleave", () => {
+      isDown = false;
+    });
+
+    slider.addEventListener("mouseup", () => {
+      isDown = false;
+    });
+
+    slider.addEventListener("mousemove", (e) => {
+      if (!isDown) return;
+      e.preventDefault();
+      const x = e.pageX - slider.offsetLeft;
+      const walk = (x - startX) * 1.5;
+      slider.scrollLeft = scrollLeft - walk;
+    });
+  }, []);
+
+  return (
+    <div ref={sectionRef}>
+      <div className="sm:px-0 px-4 2xl:max-w-[1340px] md:max-w-[1200px] mx-auto w-full py-20 sm:flex justify-between items-start bg-white overflow-hidden">
+        <div>
+          <p className="services-subtitle text-black mt-4 font-semibold text-xl">
+            <span className="text-[#F05A28] relative -top-[0.2em]">.</span>{" "}
+            Services
+          </p>
+
+          <h1 className="services-title text-black font-bold text-4xl sm:text-[clamp(4rem,6vw,5rem)] leading-tight max-w-4xl">
+            What We Do <span className="text-[#F05A28]">.</span>
+          </h1>
+        </div>
+
+        <div className="flex flex-col gap-4">
+          <p className="text-[#6E6E73] text-lg max-w-xl pt-10">
+            We specialise in cinematic vertical production. From concept to
+            delivery, we craft mobile-first stories engineered for audience
+            impact and global distribution.
+          </p>
+
+          <Link href="/services">
+            <p className="text-[#F05A28] text-lg font-semibold cursor-pointer hover:underline">
+              View All Services
+            </p>
+          </Link>
+        </div>
+      </div>
+
+      <div className="2xl:max-w-[1340px] md:max-w-[1200px] mx-auto w-full pb-28 bg-white">
+        <div
+          ref={scrollRef}
+          className="flex gap-2 sm:gap-8 overflow-x-auto snap-x snap-mandatory pb-4 cursor-grab horizontal-scroll sm:mx-0 mx-3"
+        >
+          {services.map((service, index) => (
+            <Link key={service.id} href={service.link}>
+              <div
+                className="service-card relative rounded-2xl overflow-hidden h-[550px] cursor-pointer group min-w-[370px] sm:min-w-[380px] lg:min-w-[420px] snap-start flex-shrink-0"
+                style={{ transform: "translateZ(0)" }}
+              >
+                {index === 0 && service.video ? (
+                  <video
+                    src={service.video}
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    poster={service.image}
+                    className="w-full h-full object-cover"
+                  />
+                ) : (
+                  <Image
+                    src={service.image}
+                    alt={service.title}
+                    fill
+                    className="object-cover"
+                  />
+                )}
+
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
+
+                <div className="service-badge absolute top-5 left-5 bg-[#F05A28] text-white text-sm px-5 py-2 rounded-full font-bold shadow-xl">
+                  Service
+                </div>
+
+                <div className="absolute bottom-6 left-6 right-6 text-white z-10">
+                  <h3 className="font-bold text-3xl mb-3 drop-shadow-2xl">
+                    {service.title}
+                  </h3>
+
+                  <p className="service-desc hidden sm:flex text-gray-100 text-base leading-relaxed max-h-16 overflow-hidden">
+                    {service.description}
+                  </p>
+                </div>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
