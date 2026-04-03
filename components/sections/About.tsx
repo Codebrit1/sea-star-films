@@ -170,6 +170,9 @@ const scrollOneCard = (direction: "left" | "right") => {
           <h1 ref={titleRef} className="text-black font-grotesk font-bold text-4xl sm:text-[clamp(4rem,6vw,5rem)] sm:leading-[75px] max-w-4xl">
             Our Previous <br /> Projects<span className="text-[#F05A28]">.</span>
           </h1>
+          <p className="text-[#6E6E73] text-lg max-w-2xl mt-6 font-medium">
+            Check out our portfolio of vertical short drama productions and vertical series production projects that have engaged audiences and delivered measurable results.
+          </p>
         </div>
 
         <div className="flex items-center gap-4 sm:pt-0 pt-6">

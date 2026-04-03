@@ -1,6 +1,7 @@
 "use client";
 import Button from "@/components/common/Button";
-
+import LineProductionFAQs from "@/components/sections/LineProductionFAQs";
+import Head from "next/head";
 import { motion } from "framer-motion";
 import Link from "next/link";
 
@@ -8,6 +9,10 @@ import Link from "next/link";
 export default function lineProduction() {
   return (
     <>
+      <Head>
+        <title>Line Production Services UK | Film & TV Production Support UK</title>
+        <meta name="description" content="Professional line production services in the UK for film, TV, and commercials. Budgeting, scheduling, crew, locations, and full production support across the UK." />
+      </Head>
       <section className="relative w-full min-h-[500px] sm:min-h-[500px] items-end flex justify-center bg-[url('/images/services/services-bg.webp')] bg-cover bg-center">
         <div className="max-w-[1340px] mx-auto w-full relative z-10 flex flex-row justify-center items-center h-full px-4 md:px-4 lg:px-4 pt-40 py-20">
           <div className="w-full sm:max-w-5xl">
@@ -47,16 +52,16 @@ export default function lineProduction() {
           </motion.h1>
           <div className="bg-[#D9E5E3] p-6 my-4 rounded-2xl">
             <span className="font-dmSans font-semibold text-2xl sm:text-3xl text-[#6E6E73]">
-              Your trusted production arm in the UK, designed to execute without compromise.
+Your Trusted Film & TV Production Partner
 
             </span>
           </div>
           <p className="text-[#6E6E73] text-lg max-w-xl pt-3 font-semibold">
-          We are a UK based line production partner for international studios, producers, and platforms, delivering seamless production support for projects ranging from music videos to feature films across London and the UK. From early prep to final delivery, we act as a reliable local extension of your production team, navigating UK regulations, locations and logistics with clarity and efficiency. During production, our line producers oversee both the budget and the shoot, working on set and in the office to manage the unexpected and implement practical, creative solutions that keep the production moving. Our approach is hands on and solutions driven, allowing creatives to focus on the work while we keep the production on track, compliant and moving forward. Every decision is made with the goal of delivering high quality results while keeping the schedule, the budget and creative vision in mind.
+Sea Star Productions offers professional line production services UK, providing reliable support for film, television, and branded content projects. As a leading film line production UK company, we act as a local extension of your production team, delivering seamless execution across London and the UK.
 
             <br />
             <br />
-           Our team combines high end film and television expertise with a practical, detail driven approach to line production, ensuring your project isn't just produced, it is executed with control, clarity and efficiency.
+Whether you are an international studio, producer, or platform, we ensure your project is handled efficiently, on budget, and to the highest creative standard.
 
             <br /> <br />
           </p>
@@ -123,7 +128,7 @@ export default function lineProduction() {
         </div>
       </section>
 
-      <div className="max-w-[1340px] sm:pt-11 sm:pb-28 mx-auto w-full sm:py-5 sm:flex items-center justify-center px-4 sm:px-0">
+      <div className="max-w-[1340px] sm:pt-11  mx-auto w-full sm:py-5 sm:flex items-center justify-center px-4 sm:px-0">
         <video
           src="/video/whatwedo3.1.MP4"
           autoPlay
@@ -133,6 +138,8 @@ export default function lineProduction() {
           className="w-full aspect-video rounded-2xl object-cover"
         ></video>
       </div>
+
+      <LineProductionFAQs />
     </>
   );
 }

@@ -10,6 +10,9 @@ const logos = [
   "/images/14.png",
   "/images/15.png",
   "/images/16.webp",
+  "/images/17.png",
+  "/images/18.webp",
+  "/images/19.webp",
 ];
 
 export default function LogoCarousel() {

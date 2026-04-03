@@ -61,12 +61,12 @@ What We Produce
 
 <li className="flex gap-2">
 <CircleCheck className="text-[#F05A28]" size={32}/>
-Branded microdrama series: 8 to 20 episodes, 30 to 90 seconds each
+Branded micro drama series (8–20 episodes, 30–90 seconds)
 </li>
 
 <li className="flex gap-2">
 <CircleCheck className="text-[#F05A28]" size={24}/>
-Vertical first cinematography and edit language
+Vertical-first cinematography and editing
 </li>
 
 </ul>
@@ -74,7 +74,7 @@ Vertical first cinematography and edit language
 <ul className="space-y-5 text-[#1E2939] pb-5">
 <li className="flex gap-2">
 <CircleCheck className="text-[#F05A28]" size={32}/>
-Script and hook structure designed for scroll behaviour and repeat viewing
+Story-driven content built for mobile engagement
 </li>
 </ul>
 

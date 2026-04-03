@@ -164,7 +164,7 @@ export default function Whatyouneed() {
               </h2>
 
               <p ref={subtitleRef} className="text-gray-400 text-lg max-w-xl pt-10">
-                Sea Star Productions is a London-based film Vertical Production Company driven by bold storytelling and visual innovation.
+                Sea Star Productions is a London-based micro drama production company and creative vertical drama studio specialising in cinematic vertical drama production for mobile audiences. We produce high-quality short drama productions and vertical storytelling for global platforms, studios, and brands.
               </p>
 
               <div

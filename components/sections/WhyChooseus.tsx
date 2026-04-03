@@ -9,10 +9,11 @@ import AnimatedCounter from "./AnimatedCounter";
 gsap.registerPlugin(ScrollTrigger);
 
 const accordionsData = [
-  { id: 1, number: "01", title: "Made For Vertical. Edited For Vertical.", description: "We shoot and edit for exclusively vertical video production. No cropping, no repurposing, just professional mobile native content." },
-  { id: 2, number: "02", title: "Fast Turnarounds Without Compromise", description: "We work to the standard tight vertical timelines whilst maintaining amazing quality. We source industry standard equipment from sister company Sea Star Rentals, and our crew all have roots in HETV and feature films." },
-  { id: 3, number: "03", title: "Platform Ready Episodic Packs", description: "We can handle everything from script to marketing materials for your platform. We also have a catalogue of ready to license premium tiles to ensure fresh content is always available for your audience." },
-  { id: 4, number: "04", title: "Accent Ready Casting", description: "We may be based in the UK but we have a huge talent pool of incredible vertical actors across a range of accents. We can cast American, European and British accents with ease!" },
+  { id: 1, number: "01", title: "Bringing Ideas to Life", description: "From concept to production, we create cinematic vertical stories that make an impact. As a specialised micro drama production company, we combine creative storytelling with professional film production standards." },
+  { id: 2, number: "02", title: "Made For Vertical. Edited For Vertical.", description: "Unlike traditional production companies, we focus entirely on vertical drama production. Every project is shot and edited specifically for the 9:16 format, no cropping, no repurposing, just professional mobile-native storytelling." },
+  { id: 3, number: "03", title: "Fast Turnarounds Without Compromise", description: "Our micro drama studio works within the fast timelines of modern digital productions while maintaining exceptional quality. We use industry-standard equipment and experienced crews with backgrounds in HETV and feature films." },
+  { id: 4, number: "04", title: "Platform Ready Episodic Packs", description: "From script development to final delivery, we create platform-ready vertical drama series. Our catalogue also includes ready-to-license micro drama productions to ensure streaming platforms always have fresh and engaging content available." },
+  { id: 5, number: "05", title: "Accent Ready Casting", description: "Based in London, our vertical drama production company has access to a wide talent pool of professional actors. We regularly cast performers with British, American, and European accents, ensuring productions connect with global audiences." },
 ];
 
 export default function WhyChooseus() {
@@ -58,11 +59,6 @@ export default function WhyChooseus() {
           <h1 ref={titleRef} className="text-white font-medium text-4xl pt-2 sm:text-[clamp(4rem,6vw,5rem)] leading-tight max-w-4xl">
             Why Sea Star ?
           </h1>
-        </div>
-        <div className="flex flex-col gap-4 justify-center items-end">
-          <p className="text-white text-lg max-w-xl pt-10 pb-6 sm:pb-0">
-            Bringing Ideas to Life. From branding to production, we craft experiences that make an impact.
-          </p>
         </div>
       </div>
 

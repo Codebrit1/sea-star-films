@@ -7,13 +7,13 @@ import SplitType from "split-type";
 gsap.registerPlugin(ScrollTrigger);
 
 const faqs = [
-  { question: "What services do Sea Star offer?", answer: "We offer high-quality film and content production services, including scripted productions, commercial content, and innovative vertical projects. Sea Star also provides line production, licensing, and content partnership solutions for international platforms and brands." },
-  { question: "What is a vertical drama production?", answer: "A vertical drama production is, in our eyes 99% the same as any other tv drama production, just shot in a 9:16 frame." },
-  { question: "Why Sea Star?", answer: "We’re not like any other production company, we have always had a vertical first format and a cinematic approach. With Sea Star you get industry standard equipment, professional crew and immense talent as the bare minimum." },
-  { question: "How long does a typical project take?", answer: "Timelines vary depending on project scope and format. After an initial consultation, we provide a detailed schedule and delivery plan!" },
-  { question: "How can I get started with Sea Star?", answer: "Head to the contact us section of our website or send us an email on info@seastarfilm.com !" },
-  { question: "Can you work on vertical content for social media?", answer: "Absolutely. Vertical storytelling is one of our specialties, and we have extensive experience creating content optimised for mobile platforms." },
-  { question: "Can you work with international clients?", answer: "Definitely. We’ve collaborated with clients across the UK, Europe, and beyond, managing logistics and production for international projects." },
+  { question: "What services does Sea Star offer?", answer: "Sea Star Productions is a micro drama production company offering professional film and content production services. Our services include vertical drama production, branded microdramas, line production, and licensing partnerships for platforms, studios, and brands." },
+  { question: "What is a vertical drama production?", answer: "A vertical drama production is filmed in a 9:16 format designed specifically for smartphone viewing. It follows the same storytelling principles as traditional television drama but is optimized for mobile audiences." },
+  { question: "Why Sea Star?", answer: "We are a specialised vertical drama studio with a cinematic approach to storytelling. As a professional micro drama production company in the UK, we deliver industry-standard production quality, experienced crews, and creative storytelling." },
+  { question: "How long does a typical project take?", answer: "Production timelines depend on the scope and format of the project. After an initial consultation, our micro drama production team provides a detailed schedule and delivery plan." },
+  { question: "How can I get started with Sea Star?", answer: "You can get started by visiting the contact section of our website or emailing info@seastarfilm.com to discuss your project with our vertical drama production company." },
+  { question: "Can you work on vertical content for social media?", answer: "Yes. Our micro drama studio specialises in vertical storytelling designed for mobile platforms including TikTok, Instagram Reels, and streaming apps." },
+  { question: "Can you work with international clients?", answer: "Absolutely. As a UK-based vertical drama production company, we collaborate with clients across the UK, Europe, and globally, providing production and logistics support for international projects." },
 ];
 
 export default function FAQs() {
@@ -87,7 +87,7 @@ export default function FAQs() {
             Questions? <br />Answered<span className="text-[#F05A28]">.</span>
           </h1>
           <p className="text-[#252525]/80 text-lg max-w-2xl mx-auto mt-8 font-medium">
-            Still have questions? We’ve got you covered. Let’s clear things up for you.
+            Still have questions? We've got you covered. Let's clear things up for you.
           </p>
         </div>
 

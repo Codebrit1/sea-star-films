@@ -1,11 +1,11 @@
 "use client";
 
-import { useState } from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
+import { useState } from "react";
 
 import About from "@/components/sections/About";
-import Interview from "@/components/sections/Interview";
+import VerticalDramaFAQs from "@/components/sections/VerticalDramaFAQs";
 
 type Service = {
   id: number;
@@ -22,29 +22,26 @@ export default function VertialDrama() {
       id: 1,
       title: "Concept Development",
       description:
-        "As a microdrama production company, we specialise in developing high performing, short form content tailored for your platform’s needs. Our vertical content development process focuses on storytelling that aligns with audience trends, whilst bringing fresh storytelling to your platform. Whether you’re a streaming platform, brand or licensee we offer end to end support from ideation to delivery.",
+        "As a leading vertical drama production company, we specialise in developing high-performing short-form content tailored to your platform’s needs. Our vertical drama studio focuses on storytelling aligned with audience trends, delivering fresh narratives for streaming platforms, brands, or licensees. We provide end-to-end support from ideation to delivery for vertical series production."      ,
       image: "/images/services/services-details/s1.webp",
     },
     {
       id: 2,
       title: "Casting & Talent",
       description:
-        "We provide full casting services, sourcing talent that connects with online audiences. From narrative microdrama production to branded campaigns, we find the right faces to connect your story to your target audience. Our casting agents work closely with you to align talent with your visual identity and content goals.",
-      image: "/images/services/services-details/s5.jpg",
+"We provide full casting services for vertical mini series production and branded campaigns. Our team sources talent that connects with audiences, ensuring your vertical short drama production reaches its target viewers. Talent selection is aligned with your visual identity and content goals.",      image: "/images/services/services-details/s5.jpg",
     },
     {
       id: 3,
       title: "Filming",
       description:
-        "Our agile crews are experts in mobile first video and mini series content, filming especially for vertical 9:16 formats. As a London based microdrama production company, we combine speed and excellence to produce high quality miniseries and vertical content. Whether it’s a vertical drama or branded content, our team handles everything with a creative, vertical first mindset.",
-      image: "/images/services/services-details/s3.webp",
+"Our agile crews excel in mobile-first video and vertical series production, filming in 9:16 format. As a London-based vertical drama production company, we combine speed and creativity to produce high-quality vertical mini series and branded content. Every production is executed with a vertical-first mindset.",      image: "/images/services/services-details/s3.webp",
     },
     {
       id: 4,
       title: "Post Production",
       description:
-        "We offer prime video editing for all major platforms, with specialised post production services tailored to vertical formats. Our team handles everything from colour grading, sound design, VFX, and motion graphics to subtitles and teasers for TikTok, Instagram, and all mobile first apps. As a mobile first production company, we focus on delivering fast, polished content that performs every time.",
-      image: "/images/services/services-details/1s6.webp",
+"We deliver professional post-production for all major platforms, tailored for vertical drama production. Services include colour grading, sound design, VFX, motion graphics, subtitles, and teasers for TikTok, Instagram, and other mobile-first platforms. Our vertical drama studio ensures fast, polished content that performs consistently.",      image: "/images/services/services-details/1s6.webp",
     },
   ];
 
@@ -122,9 +119,12 @@ export default function VertialDrama() {
       </div>
 
       {/* ABOUT SECTION */}
-      <div className="pb-20">
+      <div >
         <About />
       </div>
+
+      {/* FAQ SECTION */}
+      <VerticalDramaFAQs />
     </>
   );
 }

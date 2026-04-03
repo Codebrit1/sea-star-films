@@ -76,8 +76,7 @@ className="max-w-[1300px] 2xl:max-w-[1340px] mx-auto w-full px-4 sm:px-0 pt-24 p
             <span className="text-[#F05A28]">.</span>
           </motion.h1>
             <p className="text-[#6E6E73] text-lg max-w-2xl sm:pt-3 font-medium">
-We produce premium 9:16 episodic series for brands and platforms, delivered as a full campaign ready package.
-            <br />
+As a creative micro drama production company, we deliver premium branded vertical drama and branded micro drama series for brands and platforms. Our vertical drama studio creates campaign-ready content designed for engagement and performance.            <br />
           
 
           </p>
@@ -97,7 +96,7 @@ We produce premium 9:16 episodic series for brands and platforms, delivered as a
       Formats.
     </span>
     <span className="font-dmSans text-xl sm:text-xl text-[#6E6E73]">
-      9:16 episodic, cutdowns, trailers, captions, key art.
+9:16 episodic series, cutdowns, trailers, captions, key art.
     </span>
   </motion.div>
 
@@ -109,7 +108,7 @@ We produce premium 9:16 episodic series for brands and platforms, delivered as a
       Speed.
     </span>
     <span className="font-dmSans text-xl sm:text-xl text-[#6E6E73]">
-      Typical delivery in 3 to 6 weeks depending on scope
+Typical delivery in 3–6 weeks depending on scope.
     </span>
   </motion.div>
 
@@ -121,7 +120,7 @@ We produce premium 9:16 episodic series for brands and platforms, delivered as a
       Process.
     </span>
     <span className="font-dmSans text-xl sm:text-xl text-[#6E6E73]">
-      Structured approvals, brand safety, and delivery QC
+Structured approvals, brand safety, and delivery QC from a trusted branded short drama production team.
     </span>
   </motion.div>
 
@@ -155,16 +154,16 @@ We produce premium 9:16 episodic series for brands and platforms, delivered as a
                   transition={{ duration: 1 }}
                   className="text-white font-medium text-2xl sm:text-4xl max-w-3xl text-left pb-10 leading-tight"
                 >
-                  Mastering Brand Activation in the Age of Microdrama
+Mastering Brand Activation in the Age of Microdrama
                  
       
                 </motion.h1>
                 <p className="text-[#D0D0D0] text-lg max-w-xl">
-                 Marketing is evolving fast as audiences' attention continues to shift and right now, our phones are winning the battle. For brands, the challenge isn't just awareness anymore; it's activation, creating emotional connections that turn attention into engagement, loyalty, and action.
+Marketing is evolving fast, and mobile-first content is leading the shift. Our branded micro drama production approach helps brands move beyond awareness into real engagement.
                 </p>
                 <div className="bg-[#F05A28] max-w-3xl rounded-2xl p-4 mt-5">
                   <p className="text-lg text-white">
-                  This is where we come in! We craft narrative driven 9:16 stories designed for scroll culture, with a distinct vertical edge. Our dedicated branded vertical writers work with you to weave your brand's personality, values, and story into its very own microdrama series. These series aren't just made for social media; they're ready to reach global audiences through dedicated microdrama platforms, amplifying your brand far beyond existing social media channels.
+We create narrative-driven 9:16 stories designed for scroll culture. Through vertical branded storytelling, we turn your brand into an engaging micro drama marketing campaign built for social media and global platforms.
                   </p>
                 </div>
              
@@ -202,7 +201,7 @@ className="rounded-2xl object-cover"
 
 
 <h2 className="text-[#1E2939] font-bold text-3xl sm:text-[44px] leading-tight mb-6">
-Engaging the Influential <br/> Vertical Audience
+Engaging the<br/> Vertical Audience
 <span className="text-[#F05A28]">.</span>
 </h2>
 
@@ -211,13 +210,13 @@ Engaging the Influential <br/> Vertical Audience
 
 <div className="bg-[#F05A28] text-white rounded-lg px-6 py-4 max-w-xl mb-6">
 <p className="text-lg font-medium">
-The vertical audience isn't just engaged, they're influential and have real buying power.
+Today’s audience is mobile-first, engaged, and action-driven. Our branded vertical drama approach encourages interaction, sharing, and deeper brand connection.
 </p>
 </div>
 
 
 <p className="text-[#6E6E73] text-lg max-w-xl mb-6">
-The micro drama format encourages interaction, sharing, and even spending, giving your brand the opportunity to connect with audiences in ways traditional formats can't. This approach enables your brand to participate in culture rather than compete with it, using storytelling that aligns with how people actually watch today.
+As a micro drama production company, we help brands become part of culture through vertical branded storytelling that matches how audiences consume content today.
 </p>
 
 
@@ -278,7 +277,7 @@ transition={{ type:"spring", stiffness:300 }}
 </motion.div>
 
 <p className="text-white text-lg leading-relaxed transition-colors duration-300">
-We turn campaign messaging into episodic stories that hold attention on mobile
+Turn campaigns into engaging branded micro drama series
 </p>
 
 <div className="absolute inset-0 opacity-0 group-hover:opacity-20 bg-gradient-to-r from-[#F05A28] to-transparent transition-opacity duration-500 pointer-events-none rounded-xl"></div>
@@ -305,7 +304,7 @@ transition={{ type:"spring", stiffness:300 }}
 </motion.div>
 
 <p className="text-white text-lg leading-relaxed">
-We deliver a consistent volume of assets without creative drift
+Build high-performing micro drama marketing campaigns
 </p>
 
 <div className="absolute inset-0 opacity-0 group-hover:opacity-20 bg-gradient-to-r from-[#F05A28] to-transparent transition-opacity duration-500 pointer-events-none rounded-xl"></div>
@@ -332,8 +331,7 @@ transition={{ type:"spring", stiffness:300 }}
 </motion.div>
 
 <p className="text-white text-lg leading-relaxed">
-We protect brand safety through a clear approval workflow
-</p>
+Maintain consistency across content production</p>
 
 <div className="absolute inset-0 opacity-0 group-hover:opacity-20 bg-gradient-to-r from-[#F05A28] to-transparent transition-opacity duration-500 pointer-events-none rounded-xl"></div>
 
@@ -359,8 +357,7 @@ transition={{ type:"spring", stiffness:300 }}
 </motion.div>
 
 <p className="text-white text-lg leading-relaxed">
-We reduce production risk with a delivery ready process and QC
-</p>
+Ensure brand safety with structured workflows</p>
 
 <div className="absolute inset-0 opacity-0 group-hover:opacity-20 bg-gradient-to-r from-[#F05A28] to-transparent transition-opacity duration-500 pointer-events-none rounded-xl"></div>
 
@@ -427,11 +424,11 @@ className="flex justify-center mb-4"
 </motion.div>
 
 <h4 className="text-[#1E2939] font-semibold text-lg mb-1">
-Script Sign Off
+Script sign-off
 </h4>
 
 <p className="text-[#6E6E73] text-sm">
-Before production begins
+before production
 </p>
 
 <div className="absolute inset-0 opacity-0 group-hover:opacity-20 bg-gradient-to-r from-[#F05A28] to-transparent transition-opacity duration-500 pointer-events-none rounded-2xl"></div>
@@ -460,11 +457,11 @@ className="flex justify-center mb-4"
 </motion.div>
 
 <h4 className="text-[#1E2939] font-semibold text-lg mb-1">
-Wardrobe Approval
+Wardrobe and product
 </h4>
 
 <p className="text-[#6E6E73] text-sm">
-Product integration sign-off
+integration approval
 </p>
 
 <div className="absolute inset-0 opacity-0 group-hover:opacity-20 bg-gradient-to-r from-[#F05A28] to-transparent transition-opacity duration-500 pointer-events-none rounded-2xl"></div>
@@ -493,11 +490,11 @@ className="flex justify-center mb-4"
 </motion.div>
 
 <h4 className="text-[#1E2939] font-semibold text-lg mb-1">
-Rough Cut Approval
+Rough cut approval
 </h4>
 
 <p className="text-[#6E6E73] text-sm">
-Review before final delivery
+before final delivery
 </p>
 
 <div className="absolute inset-0 opacity-0 group-hover:opacity-20 bg-gradient-to-r from-[#F05A28] to-transparent transition-opacity duration-500 pointer-events-none rounded-2xl"></div>
@@ -526,11 +523,11 @@ className="flex justify-center mb-4"
 </motion.div>
 
 <h4 className="text-[#1E2939] font-semibold text-lg mb-1">
-Final Master
+Final master delivery 
 </h4>
 
 <p className="text-[#6E6E73] text-sm">
-Approval and delivery QC
+with full QC
 </p>
 
 <div className="absolute inset-0 opacity-0 group-hover:opacity-20 bg-gradient-to-r from-[#F05A28] to-transparent transition-opacity duration-500 pointer-events-none rounded-2xl"></div>

@@ -6,27 +6,27 @@ import { motion } from "framer-motion";
 const steps = [
   {
     title: "Discovery",
-    text: "We dive into your brands personality, your audience and your long term goals; keeping your future activations in mind.",
+    text: "We understand your brand, audience, and campaign goals.",
     icon: "/images/1st.svg",
   },
   {
     title: "The Story",
-    text: "Our specialist vertical writers craft emotionally driven narratives that position your brand at the center.",
+    text: "We craft narratives designed for branded micro drama production and audience engagement.",
     icon: "/images/2nd.svg",
   },
   {
     title: "Pre-Production",
-    text: "Our in house production team scouts locations, casts talent and prepares every detail collaboratively. Keeping you at the centre of the story.",
+    text: "Casting, locations, and planning handled by our expert team.",
     icon: "/images/3rd.svg",
   },
   {
-    title: "Lights, Camera, Action!",
-    text: "Your shoot starts with a professional micro-drama crew experienced in 9:16 bringing your brand’s story to life.",
+    title: "Production",
+    text: "Professional 9:16 filming by a specialised vertical drama studio.",
     icon: "/images/4th.svg",
   },
   {
     title: "Delivery And Licensing",
-    text: "We edit your series for vertical platforms or social media and can license globally for expanded reach.",
+    text: "We deliver platform-ready content and support global distribution.",
     icon: "/images/5th.svg",
   },
 ];

@@ -10,9 +10,9 @@ gsap.registerPlugin(ScrollTrigger);
 const services = [
   {
     id: 1,
-    title: "Vertical Drama Productions",
+    title: "Vertical Drama Production",
     description:
-      "We specialise in high performing, story led microdramas and vertical content, tailored to your platform’s needs and audience trends. From casting and filming to post production, we provide end to end support to deliver polished, mobile first content that engages and entertains.",
+      "We specialise in high-performing micro drama production in the UK, creating story-driven vertical content tailored to platform trends and audience behaviour. As an experienced vertical drama production company, we manage everything from casting and filming to post-production, delivering polished short drama productions designed specifically for the 9:16 mobile format.",
     image: "/images/services1.webp",
     video: "/video/Vertical-Drama-Productions.MOV",
     link: "/vertical-drama",
@@ -21,7 +21,7 @@ const services = [
     id: 2,
     title: "Branded Microdrama",
     description:
-      "Marketing is evolving fast as audiences' attention continues to shift and right now, our phones are winning the battle. For brands, the challenge isn't just awareness anymore; it's activation, creating emotional connections that turn attention into engagement, loyalty, and action.",
+      "Marketing is evolving rapidly as mobile content dominates audience attention. Our branded microdrama productions help brands turn storytelling into engagement. As a creative micro drama production company, we produce compelling vertical stories that transform brand messages into emotional connections, building audience loyalty and action.",
     image: "/images/140.png",
     link: "/branded-microdrama",
   },
@@ -29,7 +29,7 @@ const services = [
     id: 3,
     title: "Line Production",
     description:
-      "We are a UK based line production partner for global studios and producers, delivering seamless production support for television and film across London and the UK.",
+      "Sea Star Productions is a trusted UK line production partner for global studios and producers. Our team provides seamless production support, experienced crews, and professional workflows for international productions filming in the UK.",
     image: "/images/services3.webp",
     link: "/line-production",
   },
@@ -37,7 +37,7 @@ const services = [
     id: 4,
     title: "Licensing & Content Partnership",
     description:
-      "Our catalogue blends original productions with hand picked microdramas from leading production companies and platforms.",
+      "Our vertical drama studio offers a growing catalogue of original and curated micro dramas and short drama productions from leading creators and platforms. We partner with studios and streaming platforms to deliver premium vertical content ready for global distribution.",
     image: "/images/services/licensing.jpg",
     link: "/licensing-content",
   },
@@ -157,9 +157,7 @@ export default function Services() {
 
         <div className="flex flex-col gap-4">
           <p className="text-[#6E6E73] text-lg max-w-xl pt-10">
-            We specialise in cinematic vertical production. From concept to
-            delivery, we craft mobile-first stories engineered for audience
-            impact and global distribution.
+            We specialise in cinematic vertical drama production built for mobile-first audiences. From concept to final delivery, our micro drama studio develops engaging vertical stories engineered for audience impact and global distribution.
           </p>
 
           <Link href="/services">

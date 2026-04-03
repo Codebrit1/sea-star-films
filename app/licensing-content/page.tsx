@@ -4,31 +4,32 @@ import Image from "next/image";
 import { useState } from "react";
 import { FiArrowUpRight } from "react-icons/fi";
 import Link from "next/link";
+import Head from "next/head";
 
 const faqs = [
   {
     question: "What rights are included in your licensing agreements?",
-    answer: "All titles in our catalogue come with full global rights clearance, ensuring they're ready for worldwide distribution. We offer flexible deal structures, including exclusive and non exclusive licensing, format sales, and co distribution."
+    answer: "All titles come with full global rights clearance, making them ready for micro drama distribution worldwide. We offer flexible deals including exclusive and non-exclusive short drama licensing, co-distribution, and format sales."
   },
   {
-    question: "Do you offer licensing for just one country or territory?",
-    answer: "We can but we prefer not to as it is hard to track the content stays in just that territory, this is why we also do not offer a large discounted rate if you’re looking to license content in one country."
+    question: "Do you offer licensing for one country or territory?",
+    answer: "We can offer territory-based vertical drama licensing, but we typically recommend broader distribution to ensure better performance and control across markets."
   },
   {
     question: "Are you open to offers?",
-    answer: "Yes! Let us know which titles you’re interested in and we can work together to find a deal that works for both of us."
+    answer: "Yes. Let us know which titles you're interested in, and we'll structure a micro drama licensing deal that works for both sides."
   },
   {
     question: "What types of content do you license?",
-    answer: "We specialize in short form, mobile first scripted microdramas and vertical series. Our catalogue includes both original productions and carefully selected microdramas from other production companies and platforms, all cleared for international distribution."
+    answer: "We specialise in micro drama content licensing, including short-form scripted series, vertical dramas, and mobile-first content from our curated micro drama catalogue."
   },
   {
     question: "Who can license your content?",
-    answer: "Our content is available for licensing to a broad range of partners, including AVOD, SVOD, VOD, and FAST platforms, broadcasters, streamers, and digital first platforms targeting mobile audiences."
+    answer: "Our vertical series licensing services are available to AVOD, SVOD, VOD, FAST platforms, broadcasters, and digital-first platforms targeting mobile audiences."
   },
   {
     question: "How do I access your catalogue?",
-    answer: "You can request our catalogue and explore licensing opportunities by contacting us directly, either head to our Contact Us page or send us an email at info@seastarfilm.com."
+    answer: "You can request our micro drama catalogue by contacting us via the website or emailing <a href='mailto:info@seastarfilm.com' class='text-[#F05A28] hover:underline'>info@seastarfilm.com</a> to explore licensing opportunities."
   }
 ];
 
@@ -39,6 +40,10 @@ export default function LicensingContent() {
     };
   return (
     <>
+      <Head>
+        <title>Micro Drama Content Licensing | Vertical Drama Licensing & Distribution</title>
+        <meta name="description" content="Global micro drama content licensing and vertical drama distribution. Access premium micro drama catalogue, short drama licensing, and vertical series for mobile-first platforms." />
+      </Head>
       <section className="relative w-full min-h-[500px] sm:min-h-[500px] items-end flex justify-center bg-[url('/images/services/services-bg.webp')] bg-cover bg-center">
         <div className="max-w-[1340px] mx-auto w-full relative z-10 flex flex-row justify-center items-center h-full px-4 md:px-4 lg:px-4 pt-40 py-20">
           <div className="w-full sm:max-w-5xl">
@@ -80,14 +85,9 @@ export default function LicensingContent() {
           </motion.h1>
 
           <p className="text-[#6E6E73] text-lg max-w-xl pt-3 font-semibold">
-            We are also a global content licensing and distribution company
-            connecting premium vertical storytelling with platforms worldwide.
-            Our catalogue combines original productions with carefully selected
-            microdramas from other production companies and platforms. Giving
-            partners access to mini series, micro dramas, and vertical content
-            designed to resonate with vertical audiences. All titles are cleared
-            for international distribution and ready to perform across multiple
-            markets.
+            We are a global leader in micro drama content licensing and vertical drama licensing, connecting premium vertical storytelling with platforms worldwide.
+            Our catalogue combines original productions with curated titles, offering partners access to high-quality micro drama distribution, short drama licensing, and vertical series licensing designed for mobile-first audiences.
+            All content is fully cleared for international use and ready to perform across global markets.
           </p>
         </div>
       </div>
@@ -107,9 +107,7 @@ export default function LicensingContent() {
             </h1>
 
             <p className="text-lg text-[#6E6E73] max-w-[600px] mb-6">
-              Our portfolio includes a wide mix of genres in the microdrama
-              world. From typical vertical dramas about romance and lust, to
-              stories pushing the vertical world forwards.
+              Our micro drama catalogue features a wide range of genres, from romance-driven vertical dramas to innovative storytelling formats pushing the boundaries of short-form content.
             </p>
 
             <h2 className="font-bold text-2xl text-[#252525] mb-4">
@@ -118,10 +116,10 @@ export default function LicensingContent() {
 
             <div className="mt-2 flex flex-col gap-4 max-w-xl mb-10">
               {[
-                "Short form and vertical first series for mobile audiences",
+                "Short-form and vertical-first series for mobile audiences",
                 "Scripted micro dramas designed for bingeable viewing",
-                "Original productions and acquired formats with global rights clearance",
-                "High volume catalogues for rapid deployment across markets",
+                "Original and acquired content with global rights clearance",
+                "High-volume micro drama distribution for rapid market deployment",
               ].map((text, idx) => (
                 <div key={idx} className="flex items-start gap-3">
                   <div className="shrink-0 w-6 h-6 rounded-full bg-transparent border-2 border-[#F05A28] flex items-center justify-center mt-1">
@@ -163,18 +161,18 @@ export default function LicensingContent() {
             </h1>
 
             <p className="text-lg text-[#6E6E73] max-w-[600px] mb-6">
-              We license content to a broad range of partners including
+              We provide flexible vertical drama licensing solutions to a wide range of global partners.
             </p>
 
             <h2 className="font-bold text-2xl text-[#252525] mb-4">
-              We specialise in
+              We work with
             </h2>
 
             <div className="mt-2 flex flex-col gap-4 max-w-xl mb-4">
               {[
-                "AVOD, SVOD, VOD and FAST platforms",
-                "Broadcasters and streamers seeking innovative new formats",
-                "Digital first and in app platforms targeting mobile native audiences",
+                "AVOD, SVOD, VOD, and FAST platforms",
+                "Broadcasters and streaming platforms",
+                "Digital-first and in-app platforms targeting mobile audiences",
               ].map((text, idx) => (
                 <div key={idx} className="flex items-start gap-3">
                   <div className="shrink-0 w-6 h-6 rounded-full bg-transparent border-2 border-[#F05A28] flex items-center justify-center mt-1">
@@ -200,8 +198,8 @@ export default function LicensingContent() {
               ))}
             </div>
             <div className="bg-[#D9E5E3] p-6 my-4 rounded-2xl">
-              <span className="font-dmSans font-semibold text-xl sm:text-3xl text-[#252525]">
-                We offer flexible deal structures from exclusive and non-exclusive licensing to format sales and co-distribution.
+              <span className="font-dmSans font-semibold text-lg sm:text-2xl text-[#252525]">
+                Our deals include exclusive and non-exclusive licensing, co-distribution, and format sales tailored to your platform needs.
               </span>
             </div>
           </div>
@@ -222,10 +220,10 @@ export default function LicensingContent() {
                         </motion.h1>
                          <div className="mt-2 flex flex-col gap-4 max-w-[700px] mb-10">
               {[
-                "Catalogue includes premium micro dramas and short form formats with global appeal",
-                "Full rights cleared for worldwide distribution",
-                "Content designed for high engagement in mobile-first markets",
-                "A licensing partner with the scale and flexibility to support international growth",
+                "Premium micro drama catalogue with global appeal",
+                "Full rights clearance for micro drama content licensing",
+                "Content optimised for high engagement in mobile-first markets",
+                "Scalable vertical series licensing for international growth",
               ].map((text, idx) => (
                 <div key={idx} className="flex items-start gap-3">
                   <div className="shrink-0 w-6 h-6 rounded-full bg-transparent border-2 border-[#F05A28] flex items-center justify-center mt-1">
@@ -250,9 +248,12 @@ export default function LicensingContent() {
                 </div>
               ))}
             </div>
+            <p className="text-white text-lg max-w-[700px] mb-6 font-semibold">
+              We provide the flexibility and scale needed for successful micro drama distribution across global platforms.
+            </p>
              <div className="bg-[#D9E5E3] p-6 my-4 rounded-2xl mt-2 flex gap-4 max-w-[700px] items-center justify-center mb-10">
               <span className="font-dmSans font-semibold text-lg sm:text-3xl text-[#252525]">
-                <span className="text-[#F05A28]">Get in touch</span> to request our catalogue and explore licensing opportunities
+                <span className="text-[#F05A28]">Contact us</span> to request our micro drama catalogue and explore vertical drama licensing opportunities tailored to your platform.
               </span>
               <Link href="/contact">
               <div className="bg-amber-600 rounded-4xl p-3">
@@ -285,7 +286,7 @@ export default function LicensingContent() {
       Answered<span className="text-[#F05A28]">.</span>
                   </motion.h1>
                    <p className="text-[#252525] text-lg max-w-xl pt-3 font-semibold">
-                  Still have questions? We’ve got you  covered. Let’s clear things up for you.
+                  Still have questions? We've got you  covered. Let's clear things up for you.
                   </p>
       
                 </div>
@@ -350,8 +351,7 @@ export default function LicensingContent() {
                         transition={{ duration: 0.3, ease: "easeInOut" }}
                         className="overflow-hidden"
                       >
-                        <div className="px-6 pb-5 text-[#252525] leading-relaxed">
-                          {faq.answer}
+                        <div className="px-6 pb-5 text-[#252525] leading-relaxed" dangerouslySetInnerHTML={{ __html: faq.answer }}>
                         </div>
                       </motion.div>
                     </motion.div>

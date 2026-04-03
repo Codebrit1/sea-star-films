@@ -16,9 +16,9 @@ const grotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Sea Star Productions | UK Vertical Drama Studio",
+  title: "Sea Star Productions | Micro Drama Production Company UK | Vertical Drama Studio",
   description:
-    "Sea Star Productions is a UK-based vertical drama studio creating cinematic short-form series and micro-dramas for modern mobile platforms.",
+    "Sea Star Productions is a leading micro drama production company in the UK specialising in vertical drama production, short drama content, branded microdramas, and mobile-first storytelling.",
     verification: {
     google: "ooL16cze6QlozF0d0asODl5gR2rPTvQLZ7mqjlcyWyc",
   },

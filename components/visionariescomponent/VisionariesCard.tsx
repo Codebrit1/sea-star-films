@@ -43,6 +43,12 @@ Defne also leads on location management at Sea Star Productions, collaborating w
 With a background spanning across locations, short films, marketing, and music videos, she now leads the business and marketing side of Sea Star Productions as well as supporting production processes that are reshaping how audiences engage with stories on mobile platforms.
 
 Passionate about the future of vertical dramas, she works to inspire the next generation of filmmakers to think beyond the traditional screen and instead, into an industry that is constantly growing and looking for new creatives. She also has a great insight into how vertical storytelling is integral to a brand's successful digital marketing strategy.`
+  },
+  {
+    name: "Jack Yuan",
+    role: "Director",
+    img: "/images/team/jack.webp",
+    description: `Jack is a high impact director specialising in the global vertical drama explosion. With 35+ series directed, he has accumulated over 1.64 Billion total views and generated £7.5M + ($9.4M+) in total revenue for platforms. Master of the "3 second golden hook" and high retention narrative mechanics, Jack excels at bridging Asian production efficiency with high end cinematic aesthetics for international markets.`
   }
 
 ];

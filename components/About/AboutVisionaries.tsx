@@ -9,6 +9,7 @@ const team = [
   { name: "Zeynep Yıldız", role: "Co-Founder, Producer and Casting", img: "/images/team/zeynep.webp", bio: "Zeynep Yildiz is the Co Founder and a Producer at Sea Star Productions, specialising in vertical drama and leading casting and creative development to deliver high quality, innovative storytelling for digital platforms." },
   { name: "Defne Turan", role: "Head of Production", img: "/images/team/defne.webp", bio: "Defne Turan, the Production Manager at Sea Star Productions. She brings creativity and logistical expertise to vertical video sets, leading location management and shaping the future of microdramas at Sea Star Productions." },
   { name: "Bethany Thomson", role: "Creative Lead", img: "/images/team/bethany.png", bio: "Bethany Thomson is Creative Lead at Sea Star Productions, driving the growth of vertical storytelling and inspiring the next generation of filmmakers while shaping how audiences engage with stories on mobile." },
+  { name: "Jack Yuan", role: "Director", img: "/images/team/jack.webp", bio: "Jack specialises in the global vertical drama explosion by bridging Asian production efficiency with high end cinematic aesthetics and master level retention mechanics. A high impact director with 35+ series and 1.64 billion views." },
 ];
 
 export default function AboutVisionaries() {
