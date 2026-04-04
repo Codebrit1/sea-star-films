@@ -71,13 +71,13 @@ export default function OurProcess() {
           <Image
             src="/images/line.svg"
             alt="line"
-            width={14}
-            height={700}
-            className="hidden sm:flex"
+            width={10}
+            height={500}
+            className="hidden lg:flex"
           />
         </div>
 
-        <div className="space-y-12">
+        <div className="space-y-2">
 
           {steps.map((step, i) => {
             const left = i % 2 === 0;
@@ -91,7 +91,7 @@ export default function OurProcess() {
                 whileInView={{ opacity:1, y:0 }}
                 viewport={{ once:true }}
                 transition={{ duration:0.5 }}
-                className="grid grid-cols-1 sm:grid-cols-[1fr_120px_1fr] items-center gap-6 sm:gap-0"
+                className="grid grid-cols-1 sm:grid-cols-[1fr_160px_1fr] items-center gap-6 sm:gap-0"
               >
 
                 {/* LEFT CARD */}
@@ -100,7 +100,7 @@ export default function OurProcess() {
                   {left && (
                     <motion.div
                       whileHover={{ y:-6 }}
-                      className={`bg-[#E9ECEB] rounded-xl p-6 w-full sm:w-[360px] transition-all duration-300 ${
+                      className={`bg-[#E9ECEB] rounded-xl p-6 w-full mr-3 sm:w-[480px] transition-all duration-300 ${
                         active === i
                           ? "border border-[#F05A28] shadow-lg"
                           : "border border-transparent"
@@ -131,8 +131,8 @@ export default function OurProcess() {
                     <Image
                       src={step.icon}
                       alt="step"
-                      width={52}
-                      height={52}
+                      width={72}
+                      height={56}
                     />
                   </motion.div>
                 </div>
@@ -143,7 +143,7 @@ export default function OurProcess() {
                   {!left && (
                     <motion.div
                       whileHover={{ y:-6 }}
-                      className={`bg-[#E9ECEB] rounded-xl p-6 w-full sm:w-[360px] transition-all duration-300 ${
+                      className={`bg-[#E9ECEB] rounded-xl p-6 w-full ml-3 sm:w-[480px] transition-all duration-300${
                         active === i
                           ? "border border-[#F05A28] shadow-lg"
                           : "border border-transparent"

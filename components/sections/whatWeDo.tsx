@@ -1,5 +1,5 @@
 "use client";
-import { useRef, useEffect } from "react";
+import { useRef, useEffect, useState } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
@@ -46,6 +46,7 @@ const services = [
 export default function Services() {
   const sectionRef = useRef<HTMLDivElement>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
+  const [activeId, setActiveId] = useState<number | null>(null);
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -74,10 +75,6 @@ export default function Services() {
       );
 
       document.querySelectorAll(".service-card").forEach((card, i) => {
-        const img = card.querySelector(
-          "img, video"
-        ) as HTMLImageElement | HTMLVideoElement;
-
         gsap.fromTo(
           card,
           { opacity: 0, y: 200 },
@@ -90,19 +87,6 @@ export default function Services() {
             scrollTrigger: { trigger: card, start: "top 90%" },
           }
         );
-
-        if (img) {
-          gsap.to(img, {
-            scale: 1.15,
-            ease: "none",
-            scrollTrigger: {
-              trigger: card,
-              scrub: 1.2,
-              start: "top bottom",
-              end: "bottom top",
-            },
-          });
-        }
       });
     }, sectionRef);
 
@@ -173,11 +157,15 @@ export default function Services() {
           ref={scrollRef}
           className="flex gap-2 sm:gap-8 overflow-x-auto snap-x snap-mandatory pb-4 cursor-grab horizontal-scroll sm:mx-0 mx-3"
         >
-          {services.map((service, index) => (
-            <Link key={service.id} href={service.link}>
+          {services.map((service, index) => {
+            const isActive = activeId === service.id;
+            
+            return (
               <div
+                key={service.id}
                 className="service-card relative rounded-2xl overflow-hidden h-[550px] cursor-pointer group min-w-[370px] sm:min-w-[380px] lg:min-w-[420px] snap-start flex-shrink-0"
                 style={{ transform: "translateZ(0)" }}
+                onClick={() => setActiveId(isActive ? null : service.id)}
               >
                 {index === 0 && service.video ? (
                   <video
@@ -187,35 +175,43 @@ export default function Services() {
                     muted
                     playsInline
                     poster={service.image}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                 ) : (
                   <Image
                     src={service.image}
                     alt={service.title}
                     fill
-                    className="object-cover"
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                 )}
 
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
+                <div className="absolute inset-0 bg-black/60 group-hover:bg-black/50 transition-all duration-500" />
 
                 <div className="service-badge absolute top-5 left-5 bg-[#F05A28] text-white text-sm px-5 py-2 rounded-full font-bold shadow-xl">
                   Service
                 </div>
 
-                <div className="absolute bottom-6 left-6 right-6 text-white z-10">
-                  <h3 className="font-bold text-3xl mb-3 drop-shadow-2xl">
-                    {service.title}
-                  </h3>
+                <div className="absolute bottom-6 left-6 right-6 text-white z-10 transition-all duration-500 max-w-[350px] group-hover:max-w-[500px]">
+                  <Link href={service.link}>
+                    <h3 className="font-bold text-3xl mb-1 drop-shadow-2xl transition-colors duration-300 group-hover:text-[#F05A28]">
+                      {service.title}
+                    </h3>
+                  </Link>
 
-                  <p className="service-desc hidden sm:flex text-gray-100 text-base leading-relaxed max-h-16 overflow-hidden">
+                  <span className="block text-xs text-gray-300 sm:hidden mb-2">
+                    Tap to read more
+                  </span>
+
+                  <p className={`text-base text-gray-200 leading-relaxed overflow-hidden transition-all duration-500 ${
+                    isActive ? "max-h-96" : "max-h-[60px] group-hover:max-h-96"
+                  }`}>
                     {service.description}
                   </p>
                 </div>
               </div>
-            </Link>
-          ))}
+            );
+          })}
         </div>
       </div>
     </div>

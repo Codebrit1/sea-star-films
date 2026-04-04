@@ -52,16 +52,17 @@ export default function lineProduction() {
           </motion.h1>
           <div className="bg-[#D9E5E3] p-6 my-4 rounded-2xl">
             <span className="font-dmSans font-semibold text-2xl sm:text-3xl text-[#6E6E73]">
-Your Trusted Film & TV Production Partner
+Your trusted production arm in the UK, designed to execute without compromise.
 
             </span>
           </div>
           <p className="text-[#6E6E73] text-lg max-w-xl pt-3 font-semibold">
-Sea Star Productions offers professional line production services UK, providing reliable support for film, television, and branded content projects. As a leading film line production UK company, we act as a local extension of your production team, delivering seamless execution across London and the UK.
-
+We provide line production services UK as a UK based line production partner for international studios, producers, and platforms, delivering seamless UK production services for film, TV, and digital projects ranging from music videos to feature films. As experts in film line production UK, we ensure efficient execution across every stage of production.
             <br />
             <br />
-Whether you are an international studio, producer, or platform, we ensure your project is handled efficiently, on budget, and to the highest creative standard.
+From early prep to final delivery, we act as a reliable local extension of your production team, offering complete production support in the UK while navigating UK regulations, locations, and logistics with clarity and efficiency.
+            <br /> <br />
+            Our team combines high-end film and television expertise with a practical, detail-driven approach to line production, ensuring your project isn't just produced, it is executed with control, clarity, and efficiency. We specialize in TV production services UK and film production services London, delivering excellence across both industries.
 
             <br /> <br />
           </p>
@@ -113,14 +114,13 @@ Whether you are an international studio, producer, or platform, we ensure your p
            
                <span className="text-[#F05A28]">
               {" "}
-                 seeking a reliable UK based production partner for film and television.
-            </span>{" "}
+seeking a reliable UK-based production partner offering film production services London and nationwide support.            </span>{" "}
               
             We understand both the creative and operational demands of production  and that’s what sets us apart.
 
           </motion.h1>
           <p className="text-[#D0D0D0] text-lg max-w-xl pt-3 font-semibold">
-            We speak the language of both cinema and vertical. That’s our edge.
+We speak the language of both cinema and vertical. That’s our edge.
           </p>
           <div className="flex items-center justify-start">
             <Button text="Contact Us for more information" href="/contact" />
