@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { useState } from "react";
 import Button from "../common/Button";
 import { FaArrowRight } from "react-icons/fa";
 import { SiInstagram, SiTiktok, SiLinkedin, SiYoutube } from "react-icons/si";
@@ -14,7 +15,39 @@ const instaGallery = [
 ];
 
 export default function Footer() {
+  const [email, setEmail] = useState("");
+  const [loading, setLoading] = useState(false);
+  const [msg, setMsg] = useState<{ type: "ok" | "err"; text: string } | null>(null);
+
+  const handleSubscribe = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!email) return;
+    setLoading(true);
+    setMsg(null);
+
+    try {
+      const res = await fetch("/api/subscribe", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email }),
+      });
+      const data = await res.json();
+
+      if (!res.ok) {
+        setMsg({ type: "err", text: data?.message || "Something went wrong" });
+      } else {
+        setMsg({ type: "ok", text: "Subscribed! Thanks for joining." });
+        setEmail("");
+      }
+    } catch {
+      setMsg({ type: "err", text: "Network error. Try again." });
+    } finally {
+      setLoading(false);
+    }
+  };
+
   return (
+    <>
     <footer className="w-full">
       <div className="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-5">
         {instaGallery.map((src, index) => (
@@ -81,9 +114,7 @@ export default function Footer() {
         <div className="py-12 text-gray-300">
           <div className="2xl:max-w-[1340px] md:max-w-[1200px] mx-auto w-full grid grid-cols-1 md:grid-cols-4 gap-10 px-6 border-b border-[#dadadaa6] pb-12">
             <div>
-              <h3 className="text-white text-[28px] font-semibold mb-4">
-                Location
-              </h3>
+              <h3 className="text-white text-[28px] font-semibold mb-4">Location</h3>
               <a
                 href="https://maps.app.goo.gl/HavnZWGN8CAddAa88"
                 target="_blank"
@@ -93,83 +124,37 @@ export default function Footer() {
                 Unit 10, Roslin Square, Roslin Rd, London W3 8DH
               </a>
               <div className="flex gap-3 mt-4">
-                <a
-                  href="https://www.instagram.com/seastarproductionuk/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-[#F05A28] p-2 rounded-4xl"
-                >
+                <a href="https://www.instagram.com/seastarproductionuk/" target="_blank" rel="noopener noreferrer" className="bg-[#F05A28] p-2 rounded-4xl">
                   <SiInstagram className="text-white text-2xl cursor-pointer" />
                 </a>
-                <a
-                  href="https://www.tiktok.com/@seastarproductionuk"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-[#F05A28] p-2 rounded-4xl"
-                >
+                <a href="https://www.tiktok.com/@seastarproductionuk" target="_blank" rel="noopener noreferrer" className="bg-[#F05A28] p-2 rounded-4xl">
                   <SiTiktok className="text-white text-2xl cursor-pointer" />
                 </a>
-                <a
-                  href="https://www.youtube.com/@SeaStarProduction"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-[#F05A28] p-2 rounded-4xl"
-                >
+                <a href="https://www.youtube.com/@SeaStarProduction" target="_blank" rel="noopener noreferrer" className="bg-[#F05A28] p-2 rounded-4xl">
                   <SiYoutube className="text-white text-2xl cursor-pointer" />
                 </a>
-                <a
-                  href="https://www.linkedin.com/company/100811176"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-[#F05A28] p-2 rounded-4xl"
-                >
+                <a href="https://www.linkedin.com/company/100811176" target="_blank" rel="noopener noreferrer" className="bg-[#F05A28] p-2 rounded-4xl">
                   <SiLinkedin className="text-white text-2xl cursor-pointer" />
                 </a>
               </div>
             </div>
 
             <div>
-              <h3 className="text-white text-[28px] font-semibold mb-4">
-                Pages
-              </h3>
+              <h3 className="text-white text-[28px] font-semibold mb-4">Pages</h3>
               <ul className="space-y-2 text-base sm:text-xl leading-relaxed">
-                <li>
-                  <a href="/contact" className="hover:text-[#F05A28]">
-                    Contact Us
-                  </a>
-                </li>
-                <li>
-                  <a href="/privacy-policy" className="hover:text-[#F05A28]">
-                    Privacy Policy
-                  </a>
-                </li>
-                <li>
-                  <a href="/about" className="hover:text-[#F05A28]">
-                    About
-                  </a>
-                </li>
-                <li>
-                  <a href="/industry-insights" className="hover:text-[#F05A28]">
-                    Industry Insights
-                  </a>
-                </li>
+                <li><a href="/contact" className="hover:text-[#F05A28]">Contact Us</a></li>
+                <li><a href="/privacy-policy" className="hover:text-[#F05A28]">Privacy Policy</a></li>
+                <li><a href="/about" className="hover:text-[#F05A28]">About</a></li>
+                <li><a href="/industry-insights" className="hover:text-[#F05A28]">Industry Insights</a></li>
               </ul>
             </div>
 
             <div>
-              <h3 className="text-white text-[28px] font-semibold mb-4">
-                Contact
-              </h3>
-              <a
-                href="tel:+442039181235"
-                className="text-base sm:text-xl leading-relaxed hover:text-[#F05A28] block"
-              >
+              <h3 className="text-white text-[28px] font-semibold mb-4">Contact</h3>
+              <a href="tel:+442039181235" className="text-base sm:text-xl leading-relaxed hover:text-[#F05A28] block">
                 020 3918 1235
               </a>
-              <a
-                href="mailto:info@seastarfilm.com"
-                className="text-base sm:text-xl leading-relaxed hover:text-[#F05A28] block"
-              >
+              <a href="mailto:info@seastarfilm.com" className="text-base sm:text-xl leading-relaxed hover:text-[#F05A28] block">
                 info@seastarfilm.com
               </a>
             </div>
@@ -178,28 +163,36 @@ export default function Footer() {
               <h3 className="text-white text-[28px] font-semibold mb-4">
                 Subscribe Our Newsletter
               </h3>
-              <div className="flex items-center border border-white rounded-full overflow-hidden cursor-pointer p-2 pr-4">
-                <input
-                  type="email"
-                  placeholder="Enter Email Address"
-                  className="bg-transparent text-sm px-4 py-2 w-full text-white outline-none cursor-pointer"
-                  required
-                />
-                <span
-                  className="
-          relative w-12 h-10 bg-[#F05A28] rounded-full
-          flex items-center justify-center
-        "
-                >
-                  <FaArrowRight className="text-white text-xl" />
-                </span>
-              </div>
+              <form onSubmit={handleSubscribe}>
+                <div className="flex items-center border border-white rounded-full overflow-hidden p-2 pr-4">
+                  <input
+                    type="email"
+                    placeholder="Enter Email Address"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    className="bg-transparent text-sm px-4 py-2 w-full text-white outline-none"
+                    required
+                    disabled={loading}
+                  />
+                  <button
+                    type="submit"
+                    disabled={loading}
+                    className="relative w-12 h-10 bg-[#F05A28] rounded-full flex items-center justify-center disabled:opacity-60 cursor-pointer"
+                  >
+                    <FaArrowRight className="text-white text-xl" />
+                  </button>
+                </div>
+                {msg && (
+                  <p className={`mt-2 text-sm ${msg.type === "ok" ? "text-green-400" : "text-red-400"}`}>
+                    {msg.text}
+                  </p>
+                )}
+              </form>
             </div>
           </div>
           <div className="2xl:max-w-[1340px] md:max-w-[1200px] mx-auto w-full flex justify-center items-center">
             <p className="text-base sm:text-xl leading-relaxed pt-8 text-center">
-              © 2026, All Rights Reserved by Sea Star Productions. Designed &
-              Developed by{" "}
+              © 2026, All Rights Reserved by Sea Star Productions. Designed & Developed by{" "}
               <span className="block sm:inline cursor-pointer">
                 {" "}
                 <a
@@ -217,5 +210,6 @@ export default function Footer() {
         </div>
       </div>
     </footer>
+    </>
   );
 }

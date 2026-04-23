@@ -8,11 +8,13 @@ import { FiAlignLeft } from "react-icons/fi";
 import { IoIosClose } from "react-icons/io";
 import Button from "../common/Button";
 import Link from "next/link";
+import NewsletterModal from "../common/NewsletterModal";
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const savedScrollY = useRef<number>(0);
   const navRef = useRef<HTMLElement | null>(null);
+const [newsletterOpen, setNewsletterOpen] = useState(false);
 
   const menuItems = [
     { name: "Home", href: "/" },
@@ -131,6 +133,15 @@ export default function Header() {
                   {item.name}
                 </Link>
               ))}
+              <button
+                onClick={() => {
+                  setMenuOpen(false);
+                  setNewsletterOpen(true);
+                }}
+                className="text-left cursor-pointer hover:text-[#F05A28] transition"
+              >
+                Our Newsletter
+              </button>
 
               {/* filler so you can test scrolling on desktop */}
               <div className="h-12" />
@@ -146,6 +157,10 @@ export default function Header() {
           </motion.div>
         </>
       )}
+      <NewsletterModal
+        isOpen={newsletterOpen}
+        onClose={() => setNewsletterOpen(false)}
+      />
     </header>
   );
 }

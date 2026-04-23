@@ -9,30 +9,30 @@ export default function Blog() {
 const blogPosts = [
   {
     id: 1,
-    slug: "attention-spans-are-shrinking-your-script-better-not",
-    title: "Attention Spans Are Shrinking… Your Script Better Not",
-    description:
-      "If you think writing a microdrama is the same as writing a movie or TV episode, it’s time to level up your game....",
-    image: "/images/insights/blog1.jpg",
+    slug: "vertical-drama-cost-uk",
+  title: "How Much Does a Vertical Drama Cost in the UK? (2026 Guide)",
+  description:
+    "Discover the real cost of producing a vertical drama in the UK. Learn pricing, budget breakdowns, and key factors affecting production from pre to post.",
+  image: "/images/newinsights102.png",
     featured: true,
   },
   {
     id: 2,
-    slug: "from-tv-to-tiktok-how-audiences-have-rewired-their-brains",
-    title: "From TV to TikTok: How Audiences Have Rewired Their Brains.",
-    description:
-      "Not long ago, “appointment television” was the norm. Families gathered on the sofa to catch their favorite programme,...",
-    image: "/images/blog2.webp",
+     slug: "why-london-the-ultimate-backdrop-for-microdramas",
+  title: "The Vertical Revolution: Why London is the Ultimate Backdrop for Microdramas",
+  description:
+    "If you're looking for a city that naturally fits a 9:16 frame, there is no better stage than London.",
+  image: "/images/newinsights101.jpg",
     featured: false,
   },
   {
     id: 3,
-    slug: "how-ai-is-changing-the-vertical-drama-landscape",
-    title: "How AI is Changing The Vertical Drama Landscape",
-    description:
-      "The rise of mobile first viewing has transformed the entertainment landscape. Vertical dramas; short, snackable series designed specifically....",
-    image: "/images/insights/blog2.jpg",
-    featured: false,
+  slug: "the-14-billion-revolution-why-vertical-microdramas-are-eating-hollywoods-lunch",
+  title: "The $14 Billion Revolution: Why Vertical Microdramas are Eating Hollywood's Lunch",
+description:
+    "For decades, the 'Golden Age of Television' was defined by cinema runs, sprawling seasons, and the centre of our living room TVs. But as we move through 2026, the screen in your pocket has officially staged an uprising.",
+  image: "/images/insights/blog19.jpg",
+  featured: false,
   },
 ];
 
@@ -109,7 +109,7 @@ const blogPosts = [
           </motion.div>
 
           {/* Two Smaller Cards */}
-          <div className="sm:flex self-start items-start justify-start w-full sm:w-[45%] gap-5">
+          <div className="sm:flex self-start items-start justify-start w-full sm:w-[55%] gap-5">
             {blogPosts.slice(1).map((post, index) => (
               <motion.div
                 key={post.id}
