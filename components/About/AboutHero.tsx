@@ -22,6 +22,8 @@ export default function AboutHero() {
           transition={{ duration: 1, delay: 0.4 }}
           className="text-white/80 mt-4 text-xl sm:text-[22px]"
         >
+
+          
         Sea Star Productions is a London based film Vertical Production Company driven <br className="hidden sm:block"/> by bold storytelling and visual innovation. 
         </motion.p>
         <div className="flex items-center justify-center">

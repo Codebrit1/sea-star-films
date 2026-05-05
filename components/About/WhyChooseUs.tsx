@@ -19,7 +19,7 @@ import logo from "@/public/logos/logo.webp";
     },
     {
       question: "Accent Ready Casting.",
-      answer: "We may be based in the UK but we have a huge talent pool of incredible vertical actors across a range of accents. We can cast American, European and British accents with ease! "
+      answer: "As a multi-city production company, we tap into a vast international talent pool to cast incredible vertical actors across a range of profiles. We can source American, European, and British accents with ease, ensuring your project has the perfect global appeal regardless of the location."
     },
 
   ];

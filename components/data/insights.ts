@@ -2058,7 +2058,101 @@ const insights: Insight[] = [
         "With the right planning, the right team, and the right strategy, vertical dramas can deliver exceptional value at a fraction of traditional production costs."
     }
   ]
-}
+},
+
+{
+  id: 22,
+  slug: "sea-star-productions-istanbul-launch",
+  title: "The Horizon Expands: Sea Star Productions Officially Touches Down in Istanbul",
+  description:
+    "Sea Star Productions launches its Istanbul hub, fusing London's creative strategy with Turkey's world class production scale to redefine vertical drama.",
+  image: "/images/latestblog.png",
+  date: "May 4, 2026",
+  featured: false,
+  blocks: [
+    {
+      type: "p",
+      text:
+        "We are thrilled to announce the official launch of our Istanbul production hub, marking a major milestone in Sea Star's journey as a multi-city vertical production company."
+    },
+    {
+      type: "p",
+      text:
+        "This isn't just an expansion of our geography; it's an evolution of our creative power. By planting roots in one of the world's most cinematic cities, we are fusing London's strategic creative excellence with the unparalleled production scale of the Bosphorus to offer a truly global vertical solution."
+    },
+
+    { type: "h1", text: "Why the Global Future of Vertical Drama Lives Between Two Continents" },
+    {
+      type: "p",
+      text:
+        "In the modern digital landscape, vertical storytelling has evolved into a high stakes cinematic format. At Sea Star, we operate across multiple international hubs to ensure our clients have access to an elite, diversified production ecosystem."
+    },
+    {
+      type: "p",
+      text:
+        "While our London operations serve as the gold standard for premium creative and Western market strategy, our Istanbul branch is engineered for high velocity production scale and technical agility."
+    },
+
+    { type: "h1", text: "The Turkish Edge: From Global Soap Operas to Vertical Hits" },
+    {
+      type: "p",
+      text:
+        "There is a reason Turkey is the second highest exporter of television series worldwide, trailing only the US. The Turkish film industry is built on the legendary \"Dizi\" model, a high pressure environment where world class crews produce nearly 140 minutes of cinematic content every single week."
+    },
+    {
+      type: "p",
+      text:
+        "This unique industry structure has forged an elite class of technicians who are perfectly primed for the fast paced world of Vertical Drama:"
+    },
+    {
+      type: "ul",
+      items: [
+        "Pace Meets Precision: Turkish crews are masters of efficiency, maintaining feature film visual standards while working at the breakneck speeds required for episodic vertical content.",
+        "Narrative Intensity: Much like successful vertical dramas, Turkish soaps rely on high stakes emotion and stories that hit deep and fast to keep global audiences hooked.",
+        "Technical Adaptability: Accustomed to delivering cinematic quality under tight deadlines, transitioning to the native 9:16 format is second nature to our Istanbul teams."
+      ]
+    },
+
+    { type: "h1", text: "Cinematic Diversity" },
+    {
+      type: "p",
+      text:
+        "One of the greatest strengths of our Istanbul hub is the sheer diversity of film locations. Istanbul is a city that plays many roles."
+    },
+    {
+      type: "p",
+      text:
+        "Whether your script calls for the historic, textured backdrops of the Grand Bazaar or the sleek, futuristic skyscrapers of the Levent business district, we deliver."
+    },
+
+    { type: "h1", text: "Redefining the Vertical Frontier" },
+    {
+      type: "p",
+      text:
+        "The synergy between our London and Istanbul hubs represents the next frontier of digital storytelling. We aren't just expanding our footprint; we are redefining what is possible in the vertical format."
+    },
+    {
+      type: "p",
+      text:
+        "By marrying high concept Western strategy with the world renowned production stamina of the Turkish film industry, Sea Star Productions offers a powerhouse vertical solution that is truly borderless."
+    },
+    {
+      type: "p",
+      text:
+        "We don't just capture attention; we command it. Whether you want the iconic red double deckers of London or the cinematic skyline of the Bosphorus, we at Sea Star are here to help you achieve the best results with your vertical series from script to post production."
+    },
+    {
+      type: "p",
+      text:
+        "By uniting world class strategy with global production muscle, we ensure your story doesn't just reach an audience, it resonates across borders."
+    },
+    {
+      type: "p",
+      text:
+        "Ready to lead the shift in vertical storytelling? Let's build your next global narrative together. Get in touch with us to start the conversation."
+    }
+  ]
+},
 ];
 
 export default insights;

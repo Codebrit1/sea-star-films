@@ -11,8 +11,7 @@ const services = [
   {
     id: 1,
     title: "Vertical Drama Production",
-    description:
-      "We specialise in high-performing micro drama production in the UK, creating story-driven vertical content tailored to platform trends and audience behaviour. As an experienced vertical drama production company, we manage everything from casting and filming to post-production, delivering polished short drama productions designed specifically for the 9:16 mobile format.",
+    description:"We specialise in high performing story led microdramas and vertical content tailored to your platform’s needs and audience trends. Operating through our London and Istanbul hubs, we provide end to end support from casting and filming to post production to deliver polished mobile first content that engages and entertains global audiences.",
     image: "/images/services1.webp",
     video: "/video/Vertical-Drama-Productions.MOV",
     link: "/vertical-drama",
@@ -20,8 +19,7 @@ const services = [
   {
     id: 2,
     title: "Branded Microdrama",
-    description:
-      "Marketing is evolving rapidly as mobile content dominates audience attention. Our branded microdrama productions help brands turn storytelling into engagement. As a creative micro drama production company, we produce compelling vertical stories that transform brand messages into emotional connections, building audience loyalty and action.",
+    description:"We produce high end 9:16 episodic series for brands and platforms delivered as an end to end campaign ready package. Operating across We transform premium vertical drama into high impact digital assets engineered for global engagement and executed with local expertise in both territories",
     image: "/images/140.png",
     link: "/branded-microdrama",
   },

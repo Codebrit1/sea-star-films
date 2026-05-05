@@ -9,6 +9,15 @@ export default function Blog() {
 const blogPosts = [
   {
     id: 1,
+    slug: "sea-star-productions-istanbul-launch",
+  title: "The Horizon Expands: Sea Star Productions Officially Touches Down in Istanbul",
+  description:
+    "Sea Star Productions launches its Istanbul hub, fusing London's creative strategy with Turkey's world class production scale to redefine vertical drama.",
+  image: "/images/latestblog.png",
+    featured: true,
+  },
+  {
+    id: 2,
     slug: "vertical-drama-cost-uk",
   title: "How Much Does a Vertical Drama Cost in the UK? (2026 Guide)",
   description:
@@ -25,15 +34,7 @@ const blogPosts = [
   image: "/images/newinsights101.jpg",
     featured: false,
   },
-  {
-    id: 3,
-  slug: "the-14-billion-revolution-why-vertical-microdramas-are-eating-hollywoods-lunch",
-  title: "The $14 Billion Revolution: Why Vertical Microdramas are Eating Hollywood's Lunch",
-description:
-    "For decades, the 'Golden Age of Television' was defined by cinema runs, sprawling seasons, and the centre of our living room TVs. But as we move through 2026, the screen in your pocket has officially staged an uprising.",
-  image: "/images/insights/blog19.jpg",
-  featured: false,
-  },
+
 ];
 
 

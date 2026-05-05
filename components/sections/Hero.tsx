@@ -289,7 +289,8 @@ gsap.to(".logo-track", {
           className="text-white/80 mt-6 max-w-3xl mx-auto"
           style={{ fontSize: "clamp(1rem, 1.6vw, 1.25rem)", lineHeight: 1.5 }}
         >
-         Leading the Evolution of Vertical Drama Production in the UK
+         {/* Leading the Evolution of Vertical Drama Production in the UK */}
+         Leading the Evolution of Vertical Drama Production in the UK and Turkey
         </p>
 
         <div ref={buttonRef} className="opacity-0 scale-0 mt-8">

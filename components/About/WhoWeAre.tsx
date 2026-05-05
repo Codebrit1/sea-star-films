@@ -29,25 +29,16 @@ export default function WhoWeAre() {
             Who We Are<span className="text-[#F05A28]">.</span>
           </motion.h1>
 
-          {/* TEXT UPDATED */}
+
+
           <p className="text-[#6E6E73] text-[19px] leading-[1.75] font-semibold mt-6 max-w-none">
-            Sea Star Productions is a London based film Vertical Production
-            Company driven by bold storytelling and visual innovation.
+            Sea Star Productions is a London/Istanbul based film Vertical Production Company driven by bold storytelling and visual innovation.
           </p>
 
           <p className="text-[#6E6E73] text-[19px] leading-[1.75] font-semibold mt-5 max-w-none">
-            Our roots are in high end cinema, television, and global campaigns.
-            We’ve worked with visionary directors, writers, and creatives across
-            feature films, series, and digital platforms. Now, we channel that
-            experience into vertical storytelling, where attention is earned in
-            seconds, and stories must hit deep, fast.
+           Our roots are in high end cinema, television, and global campaigns. We’ve worked with visionary directors, writers, and creatives across feature films, series, and digital platforms. Now, we channel that experience into vertical storytelling, where attention is earned in seconds, and stories must hit deep, fast. But we’re more than a production company. We’re a creative community. Our Vertical Production Company builds stories that move fast, stay memorable, and lead the shift in how the world watches. 
           </p>
 
-          <p className="text-[#6E6E73] text-[19px] leading-[1.75] font-semibold mt-5 max-w-none">
-            But we’re more than a production company. We’re a creative community.
-            Our Vertical Production Company builds stories that move fast, stay
-            memorable, and lead the shift in how the world watches.
-          </p>
         </div>
 
         {/* RIGHT IMAGE */}
